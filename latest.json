@@ -1,0 +1,26 @@
+{
+  "version": "0.11.0",
+  "pub_date": "2026-12-01T17:01:11Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://raw.githubusercontent.com/JANKelley/TimeTracker-releases/main/TimeTracker-0.11.0.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc3Z6d3VhTVhSSGg4NFhxU3ZOUGpRYTJqbk1jSHVESjk3Z3FkcXBZZHpYQWNjcElWZGFBOThjS0d6aWh1KzdNNUUrZFhrRU5naGxYZlpVdEZWM3BYaGc1c2JJU1p2Q3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQzNjc2CWZpbGU6VGltZSBUcmFja2VyLmFwcC50YXIuZ3oJdmVyc2lvbjowLjExLjAKblZWV3VONlZRUzhSTDNJTjJob1ZxSWdtdmxqQlRJREsyZVdDZ3JqYkRFRm1RT2xFcHhDa25Sam02MlgrSVVpU0JyNUFLbmlMOVh5QkxQeGhXWElBQkE9PQo="
+    },
+    "darwin-x86_64": {
+      "url": "https://raw.githubusercontent.com/JANKelley/TimeTracker-releases/main/TimeTracker-0.11.0.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc3Z6d3VhTVhSSGg4NFhxU3ZOUGpRYTJqbk1jSHVESjk3Z3FkcXBZZHpYQWNjcElWZGFBOThjS0d6aWh1KzdNNUUrZFhrRU5naGxYZlpVdEZWM3BYaGc1c2JJU1p2Q3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQzNjc2CWZpbGU6VGltZSBUcmFja2VyLmFwcC50YXIuZ3oJdmVyc2lvbjowLjExLjAKblZWV3VONlZRUzhSTDNJTjJob1ZxSWdtdmxqQlRJREsyZVdDZ3JqYkRFRm1RT2xFcHhDa25Sam02MlgrSVVpU0JyNUFLbmlMOVh5QkxQeGhXWElBQkE9PQo="
+    },
+    "windows-x86_64": {
+      "url": "https://raw.githubusercontent.com/JANKelley/TimeTracker-releases/main/TimeTracker-0.11.0-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc3Z6d3VhTVhSSG1pNm9zK3VXVnNtZGx1c3MxY1ZZbWhHWDRCU3hQeEU5Yit1dmhDV2VNSWhXTGxKOFhqRGlYWDhNMnl1eFhpOXkzbDdoc1M5OGxYZExEcXBGS1NBSUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ0MzQ0CWZpbGU6VGltZSBUcmFja2VyXzAuMTEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMS4wCkF2bTlXOWJVYjdjVGNHRW5PTVJrUWFUWDZhZFUrMTJJTEcrR1A1M3RSZGdCWTJYU0lPSndlUU4rRzlNaUh4OHpSMXprRjI3YWttc01hMktTM1g5MEJ3PT0K"
+    },
+    "windows-x86_64-nsis": {
+      "url": "https://raw.githubusercontent.com/JANKelley/TimeTracker-releases/main/TimeTracker-0.11.0-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc3Z6d3VhTVhSSG1pNm9zK3VXVnNtZGx1c3MxY1ZZbWhHWDRCU3hQeEU5Yit1dmhDV2VNSWhXTGxKOFhqRGlYWDhNMnl1eFhpOXkzbDdoc1M5OGxYZExEcXBGS1NBSUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ0MzQ0CWZpbGU6VGltZSBUcmFja2VyXzAuMTEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMS4wCkF2bTlXOWJVYjdjVGNHRW5PTVJrUWFUWDZhZFUrMTJJTEcrR1A1M3RSZGdCWTJYU0lPSndlUU4rRzlNaUh4OHpSMXprRjI3YWttc01hMktTM1g5MEJ3PT0K"
+    },
+    "windows-x86_64-msi": {
+      "url": "https://raw.githubusercontent.com/JANKelley/TimeTracker-releases/main/TimeTracker-0.11.0.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc3Z6d3VhTVhSSHE4UEg3NElhSk9uYzVvWEJnb2Y2Um5kUnl1OUM5UDlCakRUUUdOMEh1MVIvczB3Zng2SVhiS01QWUJEaFYvdGx5RG5aaFkzelhwZHlZUUNFUUk2QndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ0MzQ0CWZpbGU6VGltZSBUcmFja2VyXzAuMTEuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MC4xMS4wCmY0QXBQU0hxU3V0NTgrMW0zeXpMc1RrcVhLcjlYcU5zdUxEVWhtMFc4eG14MUZoODNMcHZEWXFHa3pmL0ZPb1VCd1BMd3hKTk16QlNIZmpQU1orWURnPT0K"
+    }
+  }
+}
